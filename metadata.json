@@ -1,0 +1,8 @@
+{
+  "name": "EduVid Transcriber & Analyst",
+  "description": "A sophisticated educational tool that transcribes YouTube videos, generates comprehensive educational reports, and creates interactive quizzes using the Gemini API.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
